@@ -10,12 +10,12 @@ This project provides a Python script that filters and maps data from a referenc
 
 ## Features
 
-- ✅ Matches lookup keys from raw data with reference Excel file
-- ✅ Extracts complete rows from reference data for matched keys
-- ✅ Automatically handles duplicate lookup keys (ensures unique output)
-- ✅ Preserves all columns from the reference Excel sheet
-- ✅ Provides detailed progress messages and error handling
-- ✅ Warns about unmatched lookup keys
+-  Matches lookup keys from raw data with reference Excel file
+-  Extracts complete rows from reference data for matched keys
+-  Automatically handles duplicate lookup keys (ensures unique output)
+-  Preserves all columns from the reference Excel sheet
+-  Provides detailed progress messages and error handling
+-  Warns about unmatched lookup keys
 
 ## Requirements
 
@@ -147,16 +147,16 @@ Output contains columns: lookup_key, project_name, location, status, capacity_mw
 
 ## Acceptance Criteria
 
-✅ **The script only fetches rows that have matching values from the raw dataset**
+ **The script only fetches rows that have matching values from the raw dataset**
 - Only lookup keys present in raw_data.csv are included in the output
 
-✅ **The output file contains all columns from the reference Excel sheet**
+ **The output file contains all columns from the reference Excel sheet**
 - All columns from reference_data.xlsx are preserved in mapped_output.csv
 
-✅ **The number of rows in the output corresponds to the number of matching values**
+ **The number of rows in the output corresponds to the number of matching values**
 - Output contains exactly one row per unique lookup key from raw data
 
-✅ **Ensure no duplicates if the raw data has repeated values**
+ **Ensure no duplicates if the raw data has repeated values**
 - Duplicate lookup keys in raw data are handled by extracting unique values
 - Duplicate rows in reference data are handled by keeping only the first match
 
