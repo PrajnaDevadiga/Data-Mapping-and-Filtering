@@ -136,13 +136,13 @@ def run_all_tests():
     print("Running tests for data_mapping.map_data...\n")
 
     test_matching_works_correctly()
-    print("✓ test_matching_works_correctly passed")
+    print("test_matching_works_correctly passed")
 
     test_duplicates_are_removed()
-    print("✓ test_duplicates_are_removed passed")
+    print("test_duplicates_are_removed passed")
 
     test_output_row_count_equals_expected()
-    print("✓ test_output_row_count_equals_expected passed")
+    print("test_output_row_count_equals_expected passed")
 
     print("\nAll tests passed!")
 
